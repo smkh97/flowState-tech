@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FlowState AI — AI-Powered B2B Lead Intelligence | The End of Sales Admin</title>
+  <meta name="description" content="Stop building lists. FlowState AI delivers ready-to-close lead dossiers with real-time technical triggers. Skip the Apollo filtering — get the Monday Battle Plan.">
+  <meta name="keywords" content="B2B lead generation, AI sales intelligence, intent data, ready-to-close leads, B2B SaaS leads, automated prospecting, sales operations, lead dossier, pipeline as a service">
+  <link rel="canonical" href="https://flowstate.ai/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FlowState AI — The End of Sales Admin">
+  <meta property="og:description" content="We deliver ready-to-close lead dossiers based on real-time technical triggers. No filtering. No admin. Just revenue.">
+  <meta property="og:url" content="https://flowstate.ai/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FlowState AI — The End of Sales Admin">
+  <meta name="twitter:description" content="AI-powered B2B lead intelligence. Ready-to-close dossiers delivered weekly.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "FlowState AI",
+    "applicationCategory": "BusinessApplication",
+    "description": "AI-powered B2B lead intelligence platform that delivers ready-to-close lead dossiers with real-time technical triggers.",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free sample intelligence report"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is FlowState AI different from Apollo or ZoomInfo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Apollo gives you a static database of contacts filtered by job title. FlowState delivers real-time 'pain triggers' — we tell you WHO to call, WHY they're hurting right now, and WHAT to say. Zero filtering, zero admin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is FlowState AI different from Clay?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Clay gives you the Legos — you spend weeks building workflows and writing AI prompts. FlowState gives you the castle. We deliver the finished intelligence sheet with signals, evidence, and outreach hooks ready to go."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What format does FlowState deliver leads in?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We deliver a branded Excel spreadsheet — your Monday Battle Plan. Each row includes the target company, the 'Why Now' signal, the evidence of their pain, the decision maker to contact, and a pre-written outreach opener."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --navy: #0f1a2e;
+      --slate: #1e293b;
+      --card: #1a2540;
+      --blue: #3b82f6;
+      --cyan: #06b6d4;
+      --lime: #84cc16;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --surface: #f8fafc;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--navy);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Layout */
+    .container { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
+    section { padding: 5rem 0; }
+
+    /* Nav */
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1rem 1.5rem; max-width: 960px; margin: 0 auto;
+    }
+    .logo { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.5px; }
+    .logo span { color: var(--cyan); }
+    nav a.cta-link {
+      font-size: 0.875rem; font-weight: 600;
+      color: var(--blue); border: 1px solid var(--blue);
+      padding: 0.5rem 1.25rem; border-radius: 6px;
+    }
+    nav a.cta-link:hover { background: var(--blue); color: #fff; text-decoration: none; }
+
+    /* Hero */
+    #hero { text-align: center; padding: 6rem 0 4rem; }
+    #hero h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 800; letter-spacing: -1px; line-height: 1.1; }
+    #hero h1 span { color: var(--cyan); }
+    #hero .sub {
+      font-size: 1.2rem; color: var(--muted); max-width: 600px;
+      margin: 1.25rem auto 2rem;
+    }
+    .badge {
+      display: inline-block; font-size: 0.8rem; font-weight: 600;
+      color: var(--lime); border: 1px solid var(--lime);
+      padding: 0.25rem 0.75rem; border-radius: 99px; margin-bottom: 1.25rem;
+      letter-spacing: 0.5px;
+    }
+
+    /* Problem */
+    #problem h2 { font-size: 1.75rem; font-weight: 700; margin-bottom: 1rem; text-align: center; }
+    #problem p.lead { text-align: center; color: var(--muted); margin-bottom: 2.5rem; max-width: 640px; margin-left: auto; margin-right: auto; }
+    .comparison {
+      width: 100%; border-collapse: collapse; font-size: 0.9rem;
+      background: var(--slate); border-radius: 8px; overflow: hidden;
+    }
+    .comparison th, .comparison td { padding: 0.85rem 1rem; text-align: left; }
+    .comparison thead th { background: var(--card); color: var(--muted); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; }
+    .comparison tbody tr { border-top: 1px solid rgba(255,255,255,0.06); }
+    .comparison .you { color: var(--cyan); font-weight: 600; }
+
+    /* How it works */
+    #how h2 { font-size: 1.75rem; font-weight: 700; margin-bottom: 2.5rem; text-align: center; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+    .step {
+      background: var(--slate); border-radius: 10px; padding: 2rem 1.5rem;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .step-num { font-size: 2rem; font-weight: 800; color: var(--blue); line-height: 1; margin-bottom: 0.75rem; }
+    .step h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+    .step p { color: var(--muted); font-size: 0.9rem; }
+
+    /* Tool */
+    #tool { padding-bottom: 3rem; }
+    #tool h2 { font-size: 1.75rem; font-weight: 700; margin-bottom: 0.5rem; text-align: center; }
+    #tool .sub { text-align: center; color: var(--muted); margin-bottom: 2rem; }
+    .form-card {
+      background: var(--slate); border-radius: 12px; padding: 2.5rem;
+      border: 1px solid rgba(255,255,255,0.08); max-width: 540px; margin: 0 auto;
+    }
+    .field { margin-bottom: 1.25rem; }
+    .field label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.35rem; color: var(--muted); }
+    .field input {
+      width: 100%; padding: 0.7rem 0.85rem; border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.12); background: var(--navy);
+      color: var(--text); font-size: 0.95rem; outline: none;
+    }
+    .field input:focus { border-color: var(--blue); }
+    .btn {
+      display: inline-block; width: 100%; padding: 0.85rem; border: none;
+      border-radius: 8px; font-size: 1rem; font-weight: 700;
+      cursor: pointer; text-align: center;
+    }
+    .btn-primary { background: var(--blue); color: #fff; }
+    .btn-primary:hover { background: #2563eb; }
+    .btn-primary:disabled { opacity: 0.5; cursor: wait; }
+    .btn-outline {
+      background: transparent; color: var(--cyan); border: 2px solid var(--cyan);
+      margin-top: 1rem;
+    }
+    .btn-outline:hover { background: var(--cyan); color: var(--navy); }
+    .error-msg { color: #f87171; font-size: 0.85rem; margin-top: 0.5rem; }
+
+    /* Results */
+    .results-wrap { max-width: 720px; margin: 0 auto; }
+    .pill-text { color: var(--cyan); font-style: italic; margin-bottom: 1.5rem; text-align: center; }
+    .lead-card {
+      background: var(--slate); border-radius: 10px; padding: 1.5rem;
+      border: 1px solid rgba(255,255,255,0.06); margin-bottom: 1rem;
+    }
+    .lead-card h4 { font-size: 1.05rem; margin-bottom: 0.75rem; }
+    .lead-card .tag { font-size: 0.75rem; background: rgba(59,130,246,0.15); color: var(--blue); padding: 0.2rem 0.6rem; border-radius: 4px; display: inline-block; margin-bottom: 0.5rem; }
+    .lead-card dl { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 0.75rem; font-size: 0.88rem; }
+    .lead-card dt { color: var(--muted); font-weight: 600; }
+    .lead-card dd { color: var(--text); }
+    .lead-card.locked {
+      opacity: 0.45; filter: blur(3px); user-select: none; pointer-events: none;
+    }
+    .download-area { text-align: center; margin-top: 2rem; }
+
+    /* Gate CTA */
+    .gate-box {
+      text-align: center; background: var(--slate); border-radius: 12px;
+      padding: 3rem 2rem; border: 1px solid rgba(6,182,212,0.2);
+      max-width: 540px; margin: 0 auto;
+    }
+    .gate-box h3 { font-size: 1.5rem; margin-bottom: 0.75rem; }
+    .gate-box p { color: var(--muted); margin-bottom: 1.5rem; }
+    .gate-box .btn { max-width: 280px; margin: 0 auto; display: block; text-decoration: none; }
+
+    /* FAQ */
+    #faq h2 { font-size: 1.75rem; font-weight: 700; margin-bottom: 2rem; text-align: center; }
+    .faq-item { margin-bottom: 1.5rem; }
+    .faq-item h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.35rem; }
+    .faq-item p { color: var(--muted); font-size: 0.92rem; }
+
+    /* Final CTA */
+    #final-cta { text-align: center; padding: 4rem 0; }
+    #final-cta h2 { font-size: 1.75rem; font-weight: 700; margin-bottom: 0.5rem; }
+    #final-cta p { color: var(--muted); margin-bottom: 2rem; }
+
+    /* Footer */
+    footer {
+      text-align: center; padding: 2rem; font-size: 0.8rem; color: var(--muted);
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    @media (max-width: 640px) {
+      section { padding: 3rem 0; }
+      .form-card { padding: 1.5rem; }
+      .comparison { font-size: 0.78rem; }
+      .comparison th, .comparison td { padding: 0.6rem 0.5rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">Flow<span>State</span> AI</div>
+      <a href="{{ sales_url }}" class="cta-link">Book a Call</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ─── Hero ──────────────────────────────────────────── -->
+    <section id="hero">
+      <div class="container">
+        <div class="badge">B2B LEAD INTELLIGENCE</div>
+        <h1>The End of <span>Sales Admin.</span></h1>
+        <p class="sub">
+          Stop building lists. Stop cleaning data. Stop guessing the "why."
+          We deliver ready-to-close dossiers based on real-time technical triggers.
+          You just hit send.
+        </p>
+        <a href="#tool" class="btn btn-primary" style="max-width:280px;display:inline-block;text-decoration:none;">Get Your Free Sample</a>
+      </div>
+    </section>
+
+    <!-- ─── Problem ───────────────────────────────────────── -->
+    <section id="problem">
+      <div class="container">
+        <h2>Why Your Current Tools Are Failing</h2>
+        <p class="lead">Apollo gives you a phone book. Clay gives you a toolbox. We give you the deal.</p>
+        <table class="comparison">
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th>Apollo / ZoomInfo</th>
+              <th>Clay</th>
+              <th>FlowState AI</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Data Freshness</td>
+              <td>Static — months old</td>
+              <td>Real-time — if you build it</td>
+              <td class="you">Real-time — automated</td>
+            </tr>
+            <tr>
+              <td>Relevance</td>
+              <td>"They have the title"</td>
+              <td>"They fit the filter"</td>
+              <td class="you">"They have the PAIN right now"</td>
+            </tr>
+            <tr>
+              <td>Setup Effort</td>
+              <td>Low effort, low results</td>
+              <td>High — steep learning curve</td>
+              <td class="you">Zero — plug and play</td>
+            </tr>
+            <tr>
+              <td>The "Why"</td>
+              <td>Not provided</td>
+              <td>You prompt for it</td>
+              <td class="you">AI-generated context</td>
+            </tr>
+            <tr>
+              <td>Outreach Hook</td>
+              <td>Generic templates</td>
+              <td>Requires AI prompting</td>
+              <td class="you">Pre-written, signal-based</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ─── How It Works ──────────────────────────────────── -->
+    <section id="how">
+      <div class="container">
+        <h2>How FlowState Works</h2>
+        <div class="steps">
+          <article class="step">
+            <div class="step-num">01</div>
+            <h3>Tell Us Your Product</h3>
+            <p>Share your company URL. Our AI identifies your "Pill" — the specific pain you solve.</p>
+          </article>
+          <article class="step">
+            <div class="step-num">02</div>
+            <h3>We Find the Pain</h3>
+            <p>Our engine scans for real-time triggers — hiring shifts, tech migrations, funding rounds, compliance gaps.</p>
+          </article>
+          <article class="step">
+            <div class="step-num">03</div>
+            <h3>You Hit Send</h3>
+            <p>Receive a branded spreadsheet with targets, signals, evidence, contacts, and pre-written outreach hooks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Tool ──────────────────────────────────────────── -->
+    <section id="tool">
+      <div class="container">
+        <h2>See It In Action</h2>
+        <p class="sub">Enter your company details. Get a sample intelligence report in 30 seconds.</p>
+
+        <!-- Form -->
+        <div id="form-section">
+          <div class="form-card">
+            <form id="lead-form" novalidate>
+              <div class="field">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+              </div>
+              <div class="field">
+                <label for="email">Work Email</label>
+                <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+              </div>
+              <div class="field">
+                <label for="company_name">Company Name</label>
+                <input type="text" id="company_name" name="company_name" placeholder="Acme Corp" required>
+              </div>
+              <div class="field">
+                <label for="company_url">Company Website</label>
+                <input type="url" id="company_url" name="company_url" placeholder="https://acme.com" required>
+              </div>
+              <button type="submit" class="btn btn-primary" id="submit-btn">Generate My Sample Report</button>
+              <p class="error-msg" id="form-error" hidden></p>
+            </form>
+          </div>
+        </div>
+
+        <!-- Loading -->
+        <div id="loading-section" hidden>
+          <div class="form-card" style="text-align:center;">
+            <p style="font-size:1.1rem;margin-bottom:0.5rem;">Analyzing your company&hellip;</p>
+            <p style="color:var(--muted);font-size:0.9rem;">Our AI is scanning for active pain triggers. This takes ~30 seconds.</p>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div id="results-section" hidden>
+          <div class="results-wrap">
+            <p class="pill-text" id="pill-text"></p>
+            <div id="leads-grid"></div>
+            <div class="download-area">
+              <button class="btn btn-primary" id="download-btn" style="max-width:320px;">Download Excel Report</button>
+              <div style="margin-top:2rem;padding:1.5rem;border:1px solid rgba(6,182,212,0.2);border-radius:10px;">
+                <p style="font-size:1.05rem;font-weight:700;margin-bottom:0.35rem;">Want 50+ leads like these every Monday?</p>
+                <p style="color:var(--muted);font-size:0.9rem;margin-bottom:1rem;">This sample is just a taste. Our full dossier includes verified contacts, deeper signals, and weekly delivery.</p>
+                <a href="{{ sales_url }}" class="btn btn-outline" style="max-width:280px;display:block;margin:0 auto;text-decoration:none;">Book a Call With Our Team</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gated -->
+        <div id="gated-section" hidden>
+          <div class="gate-box">
+            <h3>You've Already Seen the Power</h3>
+            <p>Your sample report was generated. To unlock full weekly dossiers with 50+ verified leads, talk to our team.</p>
+            <a href="{{ sales_url }}" class="btn btn-primary" style="text-decoration:none;">Book a Call — Get Full Access</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── FAQ ───────────────────────────────────────────── -->
+    <section id="faq">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <h3>How is FlowState different from Apollo or ZoomInfo?</h3>
+          <p>Apollo gives you a static database filtered by job title. FlowState delivers real-time "pain triggers" — we tell you WHO to call, WHY they're hurting right now, and WHAT to say. Zero filtering, zero admin.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How is FlowState different from Clay?</h3>
+          <p>Clay gives you the Legos — you spend weeks building workflows and prompting AI. FlowState gives you the castle. The finished intelligence sheet with signals, evidence, and outreach hooks is ready to import.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What format do leads arrive in?</h3>
+          <p>A branded Excel spreadsheet — your Monday Battle Plan. Each row includes the target company, the "Why Now" signal, evidence of their pain, the decision maker, and a pre-written outreach opener.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I get leads for any industry?</h3>
+          <p>Our AI adapts query clusters to your specific product. Whether you sell cloud security, ERP software, or industrial AI — FlowState builds bespoke signals for your exact ICP.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Final CTA ─────────────────────────────────────── -->
+    <section id="final-cta">
+      <div class="container">
+        <h2>Stop Prospecting. Start Closing.</h2>
+        <p>Apollo is a search engine. FlowState is a delivery engine.</p>
+        <a href="{{ sales_url }}" class="btn btn-primary" style="max-width:280px;display:inline-block;text-decoration:none;">Book a Call</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 FlowState AI. Pipeline-as-a-Service for B2B SaaS.</p>
+    </div>
+  </footer>
+
+  <script>
+    const $ = id => document.getElementById(id);
+    const SALES_URL = "{{ sales_url }}";
+    let userEmail = "";
+
+    function show(id) {
+      ["form-section", "loading-section", "results-section", "gated-section"]
+        .forEach(s => $(s).hidden = (s !== id));
+    }
+
+    function showError(msg) {
+      const el = $("form-error");
+      el.textContent = msg;
+      el.hidden = false;
+    }
+
+    function renderLeads(data) {
+      $("pill-text").textContent = data.pill || "";
+
+      const grid = $("leads-grid");
+      grid.innerHTML = "";
+
+      data.leads.forEach(lead => {
+        const card = document.createElement("div");
+        card.className = "lead-card" + (lead.locked ? " locked" : "");
+        card.innerHTML = lead.locked
+          ? `<h4>${lead.company}</h4><p style="color:var(--muted)">Contact sales to unlock full signal data.</p>`
+          : `<span class="tag">${lead.decision_maker || ""}</span>
+             <h4>${lead.company}</h4>
+             <dl>
+               <dt>Signal</dt><dd>${lead.signal || ""}</dd>
+               <dt>Evidence</dt><dd>${lead.evidence || ""}</dd>
+               <dt>Hook</dt><dd>${lead.hook || ""}</dd>
+             </dl>`;
+        grid.appendChild(card);
+      });
+    }
+
+    $("lead-form").addEventListener("submit", async e => {
+      e.preventDefault();
+      $("form-error").hidden = true;
+
+      const fields = Object.fromEntries(new FormData(e.target));
+      if (!fields.name || !fields.email || !fields.company_name || !fields.company_url) {
+        return showError("All fields are required.");
+      }
+
+      userEmail = fields.email.trim().toLowerCase();
+      $("submit-btn").disabled = true;
+      show("loading-section");
+
+      try {
+        const res = await fetch("/generate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(fields),
+        });
+        const data = await res.json();
+
+        if (data.gated) {
+          show("gated-section");
+          return;
+        }
+        if (data.error) {
+          show("form-section");
+          $("submit-btn").disabled = false;
+          return showError(data.error);
+        }
+
+        renderLeads(data);
+        show("results-section");
+      } catch {
+        show("form-section");
+        $("submit-btn").disabled = false;
+        showError("Something went wrong. Please try again.");
+      }
+    });
+
+    $("download-btn").addEventListener("click", async () => {
+      try {
+        const res = await fetch("/download", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: userEmail }),
+        });
+        if (!res.ok) return;
+
+        const blob = await res.blob();
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "flowstate-sample.xlsx";
+        a.click();
+        URL.revokeObjectURL(url);
+      } catch { /* silent */ }
+    });
+  </script>
+</body>
+</html>
